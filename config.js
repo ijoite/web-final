@@ -4,6 +4,7 @@ const CONFIG = {
   SITE_NAME: "시네마 코스모스",   // 공용 헤더의 서비스 이름
   MY_ID: "ijoite",                    // 내 GitHub 아이디(소문자). 내 플러스원 메뉴가 pages/MY_ID/ 로 감
   PAGES: [                      // PR로 받아 Merge한 동료 페이지(받은 뒤 내가 한 줄씩 더함)
+    { id: "030-4aud", name: "허은서 플러스원 페이지" }
     // { id: "kim123", name: "원작 소설 찾기" },
   ]
 };
